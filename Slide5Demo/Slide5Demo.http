@@ -1,0 +1,6 @@
+@Slide5Demo_HostAddress = http://localhost:5070
+
+GET {{Slide5Demo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Slide5Demo", "Slide5Demo\Slide5Demo.csproj", "{AD160EDD-5C6E-4D7C-88EB-E27FD25079D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InputValidationDemo", "InputValidationDemo\InputValidationDemo.csproj", "{AC37E7AD-1DAB-44D2-9A11-1669A1DAE8BE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD160EDD-5C6E-4D7C-88EB-E27FD25079D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD160EDD-5C6E-4D7C-88EB-E27FD25079D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD160EDD-5C6E-4D7C-88EB-E27FD25079D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD160EDD-5C6E-4D7C-88EB-E27FD25079D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC37E7AD-1DAB-44D2-9A11-1669A1DAE8BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC37E7AD-1DAB-44D2-9A11-1669A1DAE8BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC37E7AD-1DAB-44D2-9A11-1669A1DAE8BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC37E7AD-1DAB-44D2-9A11-1669A1DAE8BE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {521008AF-77BA-4A0D-A972-C6E90B6C7CC1}
+	EndGlobalSection
+EndGlobal
